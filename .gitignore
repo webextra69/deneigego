@@ -1,0 +1,17 @@
+# Configuration et secrets (jamais dans Git)
+config.php
+config-deneigego/
+.env
+
+# Sauvegardes et archives
+*.zip
+*.sql.gz
+*.bak
+
+# Fichiers propres au serveur
+googlec*.html
+error_log
+*.log
+
+# Système
+.DS_Store
